@@ -2,6 +2,10 @@
 
 **Manhunt+** is a powerful Minecraft manhunt plugin featuring compass tracking across dimensions, twists, and full control over the hunt!
 
+> ⚔️ **New from Tutla Studios: [PvP+](https://modrinth.com/plugin/pvp-plus-plugin)**, duels, parties, arenas, kits and ranked matchmaking for Paper servers.
+>
+> [![PvP+ for Paper servers. Click to get it on Modrinth](https://i.ytimg.com/vi/R4OQ6nVXjHk/maxresdefault.jpg)](https://modrinth.com/plugin/pvp-plus-plugin)
+
 ---
 
 ## ⚙️ Features & Usage
@@ -143,6 +147,6 @@ Think we’re missing something? **Contribute on [GitHub](https://github.com/Tut
 
 ## 🧪 Other Tutla Studio Projects
 
-- ⚔️ [**PvP+**](https://modrinth.com/plugin/pvp+plugin) – A Comprehensive PvP Plugin for Paper servers
+- ⚔️ [**PvP+**](https://modrinth.com/plugin/pvp-plus-plugin) – A Comprehensive PvP Plugin for Paper servers
 - 🛡️ [**LeaveBind!**](https://modrinth.com/mod/leavebind) – Leave the server with a click of a button
 - 🧾 [**Leave This, GoBack!**](https://modrinth.com/mod/leave-this-go-back) – Pressing on a slot twice returns you back to the previous slot. Useful for attribute swapping / quick tool swapping / mace pvp 
