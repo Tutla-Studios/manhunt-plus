@@ -1,0 +1,65 @@
+{
+    "github": "https://github.com/Tutla-Studios/manhunt-plus",
+    "modrinth": "https://modrinth.com/plugin/manhunt-plus",
+    "website": "https://tutla.net",
+    "api": {
+        "name": "Manhunt+",
+        "source": "reference/"
+    },
+    "faq": {
+        "Which server does Manhunt+ need?": "Paper with API version 26.1.2 and Java 25 or newer. No other plugins are needed, and players install nothing.",
+        "Why does /compass say the player is not a playing speedrunner?": "The compass only tracks speedrunners in a running game. Add the speedrunner with /manhunt speedrunner add, start with /manhunt start, then run /compass again.",
+        "Why has the compass stopped moving?": "It isn't updated while the speedrunner sneaks. In another dimension it points to the portal they took, and it keeps its last position if they haven't used the portal it needs. Right click it to update it at once.",
+        "How does each side win?": "The speedrunners win when the Ender Dragon dies while at least one of them is still playing. The hunters win when every speedrunner has died once.",
+        "Are twists, lootpools and the sides saved?": "No. Speedrunners, hunters, the time limit, custom twists and lootpools are kept in memory and are gone after a restart.",
+        "Why does /manhunt twist say Unknown twist?": "Twist names are case sensitive identifiers: default, PigOpLoot and MilkHunterOp, plus the names of your custom twists. /twist list shows labels, which can differ. Press Tab to see the identifiers.",
+        "Does the game end when the countdown runs out?": "Everyone is told the time is up and the timer stops, but the game keeps running. End it with /manhunt stop.",
+        "Who can run the commands?": "Players with permission.node, which operators have. /compass needs no permission. The console can't run any of them."
+    },
+    "Introduction": "/manhunt-plus/",
+    "Getting started": "/manhunt-plus/getting-started",
+    "Guide": {
+        "Overview": "/manhunt-plus/guide",
+        "The game": "/manhunt-plus/guide/game",
+        "Compass tracking": "/manhunt-plus/guide/compass",
+        "Twists": "/manhunt-plus/guide/twists",
+        "Custom twists": "/manhunt-plus/guide/custom-twists",
+        "Lootpools": "/manhunt-plus/guide/lootpools"
+    },
+    "Reference": {
+        "Overview": "/manhunt-plus/reference",
+        "Commands": "/manhunt-plus/reference/commands",
+        "Permissions": "/manhunt-plus/reference/permissions",
+        "Configuration": "/manhunt-plus/reference/configuration",
+        "Twist values": "/manhunt-plus/reference/twist-values",
+        "Java API": {
+            "Overview": "/manhunt-plus/reference/java",
+            "Twist": "/manhunt-plus/reference/java/twist",
+            "TwistRegister": "/manhunt-plus/reference/java/twistregister",
+            "TwistContext": "/manhunt-plus/reference/java/twistcontext",
+            "TwistsHelper": "/manhunt-plus/reference/java/twistshelper",
+            "TwistTrigger": "/manhunt-plus/reference/java/twisttrigger",
+            "TwistAction": "/manhunt-plus/reference/java/twistaction",
+            "TwistAppliesTo": "/manhunt-plus/reference/java/twistappliesto",
+            "TwistActionResponseTo": "/manhunt-plus/reference/java/twistactionresponseto",
+            "DefaultTwist": "/manhunt-plus/reference/java/defaulttwist",
+            "PigOpLoot": "/manhunt-plus/reference/java/pigoploot",
+            "MilkHunter": "/manhunt-plus/reference/java/milkhunter",
+            "Manhunt": "/manhunt-plus/reference/java/manhunt",
+            "ManhuntContext": "/manhunt-plus/reference/java/manhuntcontext",
+            "ManhuntCompass": "/manhunt-plus/reference/java/manhuntcompass",
+            "ManhuntTimer": "/manhunt-plus/reference/java/manhunttimer",
+            "PortalInfo": "/manhunt-plus/reference/java/portalinfo",
+            "ManhuntPlus": "/manhunt-plus/reference/java/manhuntplus",
+            "LootPoolManager": "/manhunt-plus/reference/java/lootpoolmanager",
+            "LootPool": "/manhunt-plus/reference/java/lootpool",
+            "LootPoolLevelling": "/manhunt-plus/reference/java/lootpoollevelling",
+            "UninitalisedLootPool": "/manhunt-plus/reference/java/uninitalisedlootpool",
+            "UninitalisedTier": "/manhunt-plus/reference/java/uninitalisedtier",
+            "TierBuilder": "/manhunt-plus/reference/java/tierbuilder",
+            "LootTier": "/manhunt-plus/reference/java/loottier",
+            "LootPoolMapping": "/manhunt-plus/reference/java/lootpoolmapping",
+            "LevellingFactory": "/manhunt-plus/reference/java/levellingfactory"
+        }
+    }
+}
