@@ -2,6 +2,10 @@
     "github": "https://github.com/Tutla-Studios/manhunt-plus",
     "modrinth": "https://modrinth.com/plugin/manhunt-plus",
     "website": "https://tutla.net",
+    "api": {
+        "name": "Manhunt+",
+        "source": "reference/"
+    },
     "faq": {
         "Which server does Manhunt+ need?": "Paper with API version 26.1.2 and Java 25 or newer. No other plugins are needed, and players install nothing.",
         "Why does /compass say the player is not a playing speedrunner?": "The compass only tracks speedrunners in a running game. Add the speedrunner with /manhunt speedrunner add, start with /manhunt start, then run /compass again.",
